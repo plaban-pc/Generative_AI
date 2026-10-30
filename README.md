@@ -1,1 +1,1 @@
-# RAG_Gen_AI
+# Gen_AI
